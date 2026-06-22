@@ -1,0 +1,61 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "text": "学习全栈开发",
+      "date": "2026-06-22",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "completed": true
+    },
+    {
+      "id": 2,
+      "text": "写一个共享待办清单",
+      "date": "2026-06-22",
+      "startTime": "14:00",
+      "endTime": "17:00",
+      "completed": false
+    },
+    {
+      "id": 3,
+      "text": "写日记",
+      "date": "2026-06-22",
+      "startTime": "",
+      "endTime": "",
+      "completed": false
+    },
+    {
+      "id": 4,
+      "text": "打游戏",
+      "date": "2026-06-22",
+      "startTime": "",
+      "endTime": "",
+      "completed": false
+    },
+    {
+      "id": 5,
+      "text": "看看书",
+      "date": "2026-06-22",
+      "startTime": "",
+      "endTime": "",
+      "completed": false
+    },
+    {
+      "id": 6,
+      "text": "这对么",
+      "date": "2026-06-22",
+      "startTime": "",
+      "endTime": "",
+      "completed": false
+    },
+    {
+      "id": 7,
+      "text": "偶不对",
+      "date": "2026-06-22",
+      "startTime": "",
+      "endTime": "",
+      "completed": false
+    }
+  ],
+  "nextId": 8
+}
